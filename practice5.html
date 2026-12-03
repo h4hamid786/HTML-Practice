@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Semantic HTML</title>
+
+    <style>
+
+        header {
+            background-color: lightblue;
+            padding: 20px;
+        }
+
+        nav {
+            background-color: lightgreen;
+            padding: 15px;
+        }
+
+        nav a {
+            margin-right: 25px;
+        }
+
+        .content {
+            display: flex;
+        }
+
+        main {
+            background-color: lightyellow;
+            padding: 20px;
+            width: 70%;
+        }
+
+        section {
+            background-color: lightpink;
+            padding: 20px;
+            margin-bottom: 20px;
+        }
+
+        article {
+            background-color: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border: 2px solid black;
+        }
+
+        aside {
+            background-color: lightgray;
+            padding: 20px;
+            width: 30%;
+        }
+
+        footer {
+            background-color: lightblue;
+            padding: 20px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+
+        <h1>HEADER</h1>
+
+        <p>
+            <b>Definition:</b>
+            Header contains introductory content of a webpage,
+            such as the website name, logo, heading or introduction.
+        </p>
+
+        <h2>My Website</h2>
+
+
+        <!-- NAVIGATION -->
+        <nav>
+
+            <h2>NAVIGATION</h2>
+
+            <p>
+                <b>Definition:</b>
+                Nav contains navigation links that help users
+                move to different pages or sections of a website.
+            </p>
+
+            <!-- Popular navigation order -->
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Services</a>
+            <a href="#">Blog</a>
+            <a href="#">Contact</a>
+
+        </nav>
+
+    </header>
+
+
+    <!-- MAIN CONTENT + ASIDE -->
+    <div class="content">
+
+        <!-- MAIN -->
+        <main>
+
+            <h1>MAIN</h1>
+
+            <p>
+                <b>Definition:</b>
+                Main contains the main and important content
+                of a webpage.
+            </p>
+
+
+            <!-- SECTION 1 -->
+            <section>
+
+                <h2>SECTION 1 - About Us</h2>
+
+                <p>
+                    <b>Definition:</b>
+                    Section groups related content together
+                    under a particular topic.
+                </p>
+
+                <p>
+                    We provide web development services.
+                </p>
+
+            </section>
+
+
+            <!-- SECTION 2 -->
+            <section>
+
+                <h2>SECTION 2 - Our Services</h2>
+
+                <p>
+                    <b>Definition:</b>
+                    Section is used to group related content
+                    under a specific topic.
+                </p>
+
+                <ul>
+                    <li>Web Development</li>
+                    <li>Software Development</li>
+                    <li>Database Management</li>
+                </ul>
+
+            </section>
+
+
+            <!-- ARTICLE -->
+            <article>
+
+                <h2>ARTICLE - Latest News</h2>
+
+                <p>
+                    <b>Definition:</b>
+                    Article contains independent and self-contained
+                    content such as a blog post or news article.
+                </p>
+
+                <h3>HTML is Easy to Learn</h3>
+
+                <p>
+                    HTML is used to create the structure
+                    of webpages.
+                </p>
+
+            </article>
+
+        </main>
+
+
+        <!-- ASIDE -->
+        <aside>
+
+            <h2>ASIDE</h2>
+
+            <p>
+                <b>Definition:</b>
+                Aside contains additional or related information.
+                It is commonly used as a sidebar.
+            </p>
+
+            <h3>Related Links</h3>
+
+            <p>HTML Tutorial</p>
+            <p>CSS Tutorial</p>
+            <p>JavaScript Tutorial</p>
+
+        </aside>
+
+    </div>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <h2>FOOTER</h2>
+
+        <p>
+            <b>Definition:</b>
+            Footer contains information placed at the bottom
+            of a webpage, such as copyright or contact information.
+        </p>
+
+        <p>Copyright © 2026 My Website</p>
+
+    </footer>
+
+</body>
+
+</html>
